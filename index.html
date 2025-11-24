@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+    <title>Hoshi AI | هوشی</title>
+    <meta name="description" content="هوشی، دستیار هوشمند فارسی" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Vazirmatn', 'sans-serif'],
+            },
+            colors: {
+              brand: {
+                DEFAULT: '#FF6B00',
+                50: '#fff7ed',
+                100: '#ffedd5',
+                200: '#fed7aa',
+                300: '#fdba74',
+                400: '#fb923c',
+                500: '#f97316',
+                600: '#ea580c',
+                700: '#c2410c',
+              },
+              dark: {
+                bg: '#121212',
+                surface: '#1E1E1E',
+                border: '#2A2A2A',
+                text: '#E0E0E0',
+                textMuted: '#A0A0A0'
+              }
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.3s ease-out',
+              'slide-up': 'slideUp 0.3s ease-out',
+              'slide-in-right': 'slideInRight 0.3s ease-out',
+              'bounce-slow': 'bounce 2s infinite',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              slideUp: {
+                '0%': { transform: 'translateY(20px)', opacity: '0' },
+                '100%': { transform: 'translateY(0)', opacity: '1' },
+              },
+              slideInRight: {
+                '0%': { transform: 'translateX(100%)' },
+                '100%': { transform: 'translateX(0)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Vazirmatn', sans-serif;
+        background-color: #FAFAFA;
+        color: #1a1a1a;
+        -webkit-tap-highlight-color: transparent;
+        overscroll-behavior-y: none; /* Prevent pull-to-refresh on mobile */
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      .dark body {
+        background-color: #121212;
+        color: #E0E0E0;
+      }
+      
+      /* Markdown Styles */
+      .prose p { margin-bottom: 0.75em; line-height: 1.7; }
+      .prose p:last-child { margin-bottom: 0; }
+      .prose strong { font-weight: 700; color: #111; }
+      .dark .prose strong { color: #fff; }
+      .prose ul { list-style-type: disc; padding-right: 1.5em; margin-bottom: 0.75em; }
+      .prose ol { list-style-type: decimal; padding-right: 1.5em; margin-bottom: 0.75em; }
+      .prose code { background-color: #f3f4f6; padding: 0.2em 0.4em; border-radius: 0.25em; font-family: monospace; font-size: 0.9em; direction: ltr; display: inline-block; color: #ea580c; }
+      .dark .prose code { background-color: #2A2A2A; color: #fb923c; }
+      .prose pre { background-color: #1f2937; color: #f3f4f6; padding: 1em; border-radius: 0.5em; overflow-x: auto; margin-bottom: 1em; direction: ltr; text-align: left; }
+      .prose pre code { background-color: transparent; padding: 0; color: inherit; display: block; }
+      .prose blockquote { border-right: 4px solid #e5e7eb; padding-right: 1em; margin-right: 0; color: #4b5563; font-style: italic; }
+      .dark .prose blockquote { border-color: #444; color: #9ca3af; }
+      .prose h1, .prose h2, .prose h3 { font-weight: 700; margin-top: 1em; margin-bottom: 0.5em; color: #111; }
+      .dark .prose h1, .dark .prose h2, .dark .prose h3 { color: #fff; }
+
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar { width: 6px; height: 6px; }
+      ::-webkit-scrollbar-track { background: transparent; }
+      ::-webkit-scrollbar-thumb { background: #e5e5e5; border-radius: 10px; }
+      .dark ::-webkit-scrollbar-thumb { background: #444; }
+      ::-webkit-scrollbar-thumb:hover { background: #d4d4d4; }
+      .dark ::-webkit-scrollbar-thumb:hover { background: #555; }
+      
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
